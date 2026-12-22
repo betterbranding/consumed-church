@@ -1,0 +1,15 @@
+<!-- ===== Consumed Church | Give | SEO (meta only) ===== -->
+<meta name="description" content="Partner with Consumed Church through tithes and offerings online or through crypto. Giving is an act of worship.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta property="og:title" content="Give | Consumed Church">
+<meta property="og:description" content="Partner with Consumed Church through tithes and offerings online or through crypto. Giving is an act of worship.">
+<meta property="og:image" content="https://betterbranding.github.io/consumed-church/assets/og.jpg">
+<meta property="og:url" content="https://consumed.church/give">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Consumed Church">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Give | Consumed Church">
+<meta name="twitter:description" content="Partner with Consumed Church through tithes and offerings online or through crypto. Giving is an act of worship.">
+<meta name="twitter:image" content="https://betterbranding.github.io/consumed-church/assets/og.jpg">
+<meta name="theme-color" content="#14100d">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Church","name":"Consumed Church","url":"https://consumed.church/","telephone":"(817) 785-8484","email":"dallasftworth@catchthefire.com","address":{"@type":"PostalAddress","streetAddress":"7601 Precinct Line Road","addressLocality":"North Richland Hills","addressRegion":"TX","postalCode":"76182","addressCountry":"US"},"sameAs":["https://www.facebook.com/theconsumedchurch","https://www.instagram.com/theconsumedchurch/","https://www.youtube.com/@TheConsumedChurch"]}</script>
