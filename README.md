@@ -7,3 +7,4 @@ Custom HTML site for Consumed Church (North Richland Hills, TX), served on GoHig
 - `ghl/` code pasted into GHL (body element + header per page)
 
 Live data (YouTube streams, Church Center events) comes from https://consumed-church.vercel.app/api/.
+
