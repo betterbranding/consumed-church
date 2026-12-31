@@ -9,8 +9,8 @@
   try {
     var sp = document.createElement('style');
     sp.id = 'fastSplash';
-    sp.textContent = 'html{background:#14100d!important}body>*{visibility:hidden!important}' +
-      'html::before{content:"";position:fixed;inset:0;z-index:2147483646;background-color:#14100d;' +
+    sp.textContent = 'html{background:#1F2F3D!important}body>*{visibility:hidden!important}' +
+      'html::before{content:"";position:fixed;inset:0;z-index:2147483646;background-color:#1F2F3D;' +
       'background-image:url(' + GH + '/assets/img/mark.png);background-repeat:no-repeat;' +
       'background-position:center calc(50% - 26px);background-size:min(96px,30vw) auto}' +
       'html::after{content:"";position:fixed;top:calc(50% + 34px);left:50%;width:26px;height:26px;margin-left:-13px;' +
